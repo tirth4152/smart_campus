@@ -1,0 +1,42 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "smart-campus-3f125",
+          "appId": "1:29880806731:android:3fececae7ba9121a544cce",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "smart-campus-3f125",
+          "configurations": {
+            "android": "1:29880806731:android:3fececae7ba9121a544cce",
+            "ios": "1:29880806731:ios:068b596736d3e943544cce",
+            "macos": "1:29880806731:ios:068b596736d3e943544cce",
+            "web": "1:29880806731:web:516ebb1d0d1ea593544cce",
+            "windows": "1:29880806731:web:d926ecaba388cfa6544cce"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ],
+      "predeploy": [
+        "npm --prefix \"$RESOURCE_DIR\" run lint"
+      ]
+    }
+  ]
+}
